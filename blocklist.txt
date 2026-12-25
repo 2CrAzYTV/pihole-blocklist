@@ -1,0 +1,5 @@
+# Eigene Pi-hole-Blockliste - eine Domain pro Zeile
+# Amazon-Werbenetz
+aax-eu.amazon-adsystem.com
+c.amazon-adsystem.com
+s.amazon-adsystem.com
